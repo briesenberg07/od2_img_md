@@ -23,6 +23,7 @@ def main():
                 comlist = ["exiftool",
                         f"-XMP-iptcCore:AltTextAccessibility={row['alt_text']}",
                         f"-ImageDescription={row['alt_text']}", 
+                        f"-ImageTitle={row['title']}",
                         asset]
                 # Run exiftool command
                 result = run(comlist, capture_output=True, text=True)
