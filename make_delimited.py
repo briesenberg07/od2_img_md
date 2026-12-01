@@ -14,7 +14,7 @@ def main():
     blankseries = [None for file in listdir(files)]
 
     # make alt text spreadsheet
-    alt_text_data = {"file": fileseries, "alt_text": blankseries}
+    alt_text_data = {"file": fileseries, "alt_text": blankseries, "title": blankseries}
     dfat = pd.DataFrame(data=alt_text_data)
     dfat.to_csv(f"{input_str}/alt_text.csv", index=False)
     print(f"Finished creating csv at {input_str}/alt_text.csv")
