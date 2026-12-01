@@ -27,6 +27,7 @@ def main():
                 "-j",
                 "-EXIF:ImageDescription",
                 "-XMP:AltTextAccessibility", # -XMP-iptcCore:AltTextAccessibility seems to work just as well
+                "-ImageTitle",
                 file_path,
             ],
             capture_output=True,
@@ -39,6 +40,7 @@ def main():
         print("File:", data.get("SourceFile"))
         print("ImageDescription:", data.get("ImageDescription", "MISSING"))
         print("AltTextAccessibility:", data.get("AltTextAccessibility", "MISSING"))
+        print("ImageTitle:", data.get("ImageTitle", "MISSING"))
 
 if __name__ == "__main__":
     main()
