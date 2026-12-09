@@ -16,7 +16,8 @@ BACKUP_ENDING = "_original"
 # MODEL = "qwen2.5vl:7b" # Better, slower model
 # MODEL = "qwen2.5vl:3b" # Decent performance, medium speed
 # MODEL = "moondream" # Worse, faster model
-MODEL = "gemma4:31b" # Only vision model for free Ollama Cloud API
+# MODEL = "gemma4:31b" # Only vision model for free Ollama Cloud API
+MODEL = "gemma4" # as of 2026-12-08 this is now the gemma version avail. for Ollama Cloud API
 
 # Set this to True if you're using a cloud model. Set it to False if you're locally running one.
 CLOUD_MODEL = True
